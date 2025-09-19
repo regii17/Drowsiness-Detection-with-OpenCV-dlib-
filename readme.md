@@ -32,6 +32,8 @@ Jika ingin manual install:
 pip install opencv-python dlib numpy scipy gTTS playsound
 ```
 
+---
+
 ## 📂 Struktur Folder
 ```bash
 drowsiness-detection/
@@ -40,10 +42,14 @@ drowsiness-detection/
 └── shape_predictor_68_face_landmarks.dat
 ```
 
+---
+
 ## ▶️ Cara Menjalankan
 ```bash
 python main.py
 ```
+
+---
 
 ## ⚙️ Parameter Utama
 - EAR_THRESH = 0.25 → Ambang batas EAR, semakin kecil semakin sensitif
